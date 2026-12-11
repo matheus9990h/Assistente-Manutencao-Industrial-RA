@@ -1,0 +1,1 @@
+# Assistente-Manutencao-Industrial-RA
